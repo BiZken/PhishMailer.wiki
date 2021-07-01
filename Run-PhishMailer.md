@@ -7,11 +7,13 @@
 python3 PhishMailer.py
 ```
 And you should see that is is looking if there is any available updates for it and when that is done, just like that you should see the main menu.
+
 <a href="https://ibb.co/HTGXTNB"><img src="https://i.ibb.co/8gPXgzN/phishmailer-main-menu-2-0.png" alt="phishmailer-main-menu-2-0" border="0"></a>
 
 ## Using Mail Creator
 **Now we can see a bunch of options everything from instagram to paypal to Riotgames etc.
 We just have to pick what we want**
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g7zrsbg/options-2-0.png" alt="options-2-0" border="0"></a>
 
 **I will go with Instagram for this example, you can see that every option got a number next to it and that is the number we will enter**
